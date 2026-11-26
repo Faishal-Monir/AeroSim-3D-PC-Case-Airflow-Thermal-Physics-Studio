@@ -1,14 +1,19 @@
 # Graph Report - Pc case air cooler simulator  (2026-11-26)
 
 ## Corpus Check
-- 27 files · ~27,531 words
+- 27 files · ~27,762 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: .bat 3, (none) 2, .css 1)
 
 ## Summary
-- 282 nodes · 538 edges · 13 communities (9 shown, 4 thin omitted)
+- 289 nodes · 545 edges · 13 communities (9 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `07ae78c1`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - package.json
@@ -31,23 +36,23 @@
 3. `Program` - 16 edges
 4. `GpuConfig` - 15 edges
 5. `compilerOptions` - 15 edges
-6. `ParticleSimulator` - 14 edges
-7. `CpuCoolerConfig` - 14 edges
-8. `App()` - 14 edges
+6. `App()` - 14 edges
+7. `ParticleSimulator` - 14 edges
+8. `CpuCoolerConfig` - 14 edges
 9. `CaseChassisStyle` - 12 edges
 10. `SimulationSettings` - 12 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `GpuPanelProps` --references--> `GpuConfig`  [EXTRACTED]
-  src/components/controls/GpuPanel.tsx → src/types/simulator.ts
-- `CpuCoolerPanelProps` --references--> `CpuCoolerConfig`  [EXTRACTED]
-  src/components/controls/CpuCoolerPanel.tsx → src/types/simulator.ts
-- `SimulatorCanvasProps` --references--> `DetectedHardware`  [EXTRACTED]
-  src/components/scene/SimulatorCanvas.tsx → src/types/simulator.ts
-- `SimulatorCanvasProps` --references--> `FanPosition`  [EXTRACTED]
-  src/components/scene/SimulatorCanvas.tsx → src/types/simulator.ts
 - `App()` --calls--> `SimulatorCanvas()`  [EXTRACTED]
   src/App.tsx → src/components/scene/SimulatorCanvas.tsx
+- `App()` --calls--> `loadSimulatorCache()`  [EXTRACTED]
+  src/App.tsx → src/utils/cacheManager.ts
+- `CpuCoolerPanelProps` --references--> `CpuCoolerConfig`  [EXTRACTED]
+  src/components/controls/CpuCoolerPanel.tsx → src/types/simulator.ts
+- `FanConfigPanelProps` --references--> `FanConfig`  [EXTRACTED]
+  src/components/controls/FanConfigPanel.tsx → src/types/simulator.ts
+- `GpuPanelProps` --references--> `GpuConfig`  [EXTRACTED]
+  src/components/controls/GpuPanel.tsx → src/types/simulator.ts
 
 ## Import Cycles
 - None detected.
@@ -55,20 +60,20 @@
 ## Communities (13 total, 4 thin omitted)
 
 ### Community 0 - "package.json"
-Cohesion: 0.07
-Nodes (40): dependencies, lucide-react@^1.70.0, react@^19.3.1, react-dom@^19.3.1, three@^0.187.0, devDependencies, autoprefixer@^10.6.2, oxlint@^1.90.0 (+32 more)
+Cohesion: 0.06
+Nodes (45): author, dependencies, lucide-react@^1.70.0, react@^19.3.1, react-dom@^19.3.1, three@^0.187.0, devDependencies, autoprefixer@^10.6.2 (+37 more)
 
 ### Community 1 - "SimulatorCanvas.tsx"
 Cohesion: 0.16
-Nodes (22): three, buildGpuAssembly(), buildMotherboardGroup(), buildPcCaseComponents(), CaseMeshComponents, createFanUnit(), FanMeshGroup, GpuBuildOptions (+14 more)
+Nodes (17): three, buildGpuAssembly(), buildMotherboardGroup(), buildPcCaseComponents(), CaseMeshComponents, createFanUnit(), FanMeshGroup, MotherboardBuildOptions (+9 more)
 
 ### Community 2 - "cacheManager.ts"
 Cohesion: 0.10
-Nodes (23): AioPushPull, GpuFanDirection, VisualizationMode, CACHE_STORAGE_KEY, clampNum(), loadSimulatorCache(), safeColor(), safeEnum() (+15 more)
+Nodes (22): AioPushPull, GpuFanDirection, CACHE_STORAGE_KEY, clampNum(), loadSimulatorCache(), safeColor(), safeEnum(), safeStr() (+14 more)
 
 ### Community 3 - "App.tsx"
 Cohesion: 0.09
-Nodes (42): lucide-react, react, App(), Window, CPU_TDP_PRESETS, CpuCoolerPanel(), CpuCoolerPanelProps, CASE_SIDES (+34 more)
+Nodes (49): lucide-react, react, App(), Window, CPU_TDP_PRESETS, CpuCoolerPanel(), CpuCoolerPanelProps, CASE_SIDES (+41 more)
 
 ### Community 4 - "compilerOptions"
 Cohesion: 0.10
@@ -79,8 +84,8 @@ Cohesion: 0.12
 Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
 
 ### Community 6 - "steps"
-Cohesion: 0.09
-Nodes (21): runs-on, steps, jobs, build-windows-release, name, on, push, workflow_dispatch (+13 more)
+Cohesion: 0.08
+Nodes (23): runs-on, steps, jobs, build-windows-release, name, on, push, workflow_dispatch (+15 more)
 
 ### Community 9 - ".oxlintrc.json"
 Cohesion: 0.33
@@ -97,16 +102,16 @@ Nodes (17): 1. Real-Time 3D Hardware & Draggable Positioning, 2. Multi-Chassis &
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `App.tsx` to `package.json`, `SimulatorCanvas.tsx`?**
-  _High betweenness centrality (0.051) - this node is a cross-community bridge._
+  _High betweenness centrality (0.054) - this node is a cross-community bridge._
 - **Should `package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.06504065040650407 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.056429232192414434 - nodes in this community are weakly interconnected._
 - **Why does `lucide-react` connect `App.tsx` to `package.json`, `SimulatorCanvas.tsx`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+  _High betweenness centrality (0.051) - this node is a cross-community bridge._
 - **Should `cacheManager.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.09782608695652174 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10276679841897234 - nodes in this community are weakly interconnected._
 - **Why does `three` connect `SimulatorCanvas.tsx` to `package.json`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+  _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **Should `App.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.0936026936026936 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0893707033315706 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.1 - nodes in this community are weakly interconnected._

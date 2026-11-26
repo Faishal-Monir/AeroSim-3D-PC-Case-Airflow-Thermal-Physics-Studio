@@ -1,8 +1,14 @@
 {
   "name": "pc-case-air-cooler-simulator",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "author": "Faishal Monir <https://github.com/Faishal-Monir>",
+  "homepage": "https://github.com/Faishal-Monir/AeroSim-3D-PC-Case-Airflow-Thermal-Physics-Studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Faishal-Monir/AeroSim-3D-PC-Case-Airflow-Thermal-Physics-Studio.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

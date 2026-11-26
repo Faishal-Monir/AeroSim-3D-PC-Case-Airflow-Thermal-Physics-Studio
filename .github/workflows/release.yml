@@ -43,6 +43,10 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
+          name: AeroSim 3D ${{ github.ref_name }}
+          body: |
+            Standalone Windows build and SHA-256 checksum for **AeroSim 3D — PC Case Airflow & Thermal Physics Studio**.
+            Maintained by [@Faishal-Monir](https://github.com/Faishal-Monir/AeroSim-3D-PC-Case-Airflow-Thermal-Physics-Studio).
           files: |
             release/AeroSim3D.exe
             release/AeroSim3D.exe.sha256

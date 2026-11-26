@@ -11,6 +11,14 @@ using System.Text;
 using System.Threading;
 using System.Windows.Forms;
 
+[assembly: AssemblyTitle("AeroSim 3D - PC Case Airflow & Thermal Physics Studio")]
+[assembly: AssemblyDescription("https://github.com/Faishal-Monir/AeroSim-3D-PC-Case-Airflow-Thermal-Physics-Studio")]
+[assembly: AssemblyCompany("Faishal-Monir (github.com/Faishal-Monir)")]
+[assembly: AssemblyProduct("AeroSim 3D")]
+[assembly: AssemblyCopyright("Copyright (c) 2026 Faishal Monir (github.com/Faishal-Monir)")]
+[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.0.0")]
+
 namespace AeroSimStandalone
 {
     internal static class Program
@@ -106,13 +114,15 @@ namespace AeroSimStandalone
             }
         }
 
+        private const string RepoUrl = "https://github.com/Faishal-Monir/AeroSim-3D-PC-Case-Airflow-Thermal-Physics-Studio";
+
         private static Form CreateControlWindow()
         {
             Form form = new Form
             {
-                Text = "AeroSim 3D \u2022 Standalone",
-                Width = 390,
-                Height = 185,
+                Text = "AeroSim 3D \u2022 Standalone (@Faishal-Monir)",
+                Width = 400,
+                Height = 205,
                 StartPosition = FormStartPosition.CenterScreen,
                 FormBorderStyle = FormBorderStyle.FixedSingle,
                 MaximizeBox = false,
@@ -144,14 +154,14 @@ namespace AeroSimStandalone
                 Text = "Use Exit in the browser tab or click Exit Simulator below to close.",
                 ForeColor = Color.FromArgb(113, 113, 122),
                 Location = new Point(18, 66),
-                Size = new Size(340, 32)
+                Size = new Size(350, 32)
             };
 
             Button openBtn = new Button
             {
                 Text = "Open in Browser",
-                Location = new Point(18, 108),
-                Size = new Size(165, 32),
+                Location = new Point(18, 102),
+                Size = new Size(168, 32),
                 FlatStyle = FlatStyle.Flat,
                 BackColor = Color.FromArgb(39, 39, 42),
                 ForeColor = Color.FromArgb(244, 244, 245),
@@ -163,8 +173,8 @@ namespace AeroSimStandalone
             Button exitBtn = new Button
             {
                 Text = "Exit Simulator",
-                Location = new Point(193, 108),
-                Size = new Size(165, 32),
+                Location = new Point(196, 102),
+                Size = new Size(168, 32),
                 FlatStyle = FlatStyle.Flat,
                 BackColor = Color.FromArgb(24, 24, 27),
                 ForeColor = Color.FromArgb(252, 165, 165),
@@ -177,6 +187,19 @@ namespace AeroSimStandalone
                 form.Close();
             };
 
+            LinkLabel creditLink = new LinkLabel
+            {
+                Text = "GitHub: @Faishal-Monir / AeroSim-3D",
+                Font = new Font("Consolas", 8.25f),
+                LinkColor = Color.FromArgb(113, 113, 122),
+                ActiveLinkColor = Color.FromArgb(228, 228, 231),
+                VisitedLinkColor = Color.FromArgb(113, 113, 122),
+                Location = new Point(18, 144),
+                AutoSize = true,
+                LinkBehavior = LinkBehavior.HoverUnderline
+            };
+            creditLink.LinkClicked += (s, e) => LaunchBrowser(RepoUrl);
+
             form.FormClosing += (s, e) => ShutdownServer();
 
             form.Controls.Add(title);
@@ -184,6 +207,7 @@ namespace AeroSimStandalone
             form.Controls.Add(hint);
             form.Controls.Add(openBtn);
             form.Controls.Add(exitBtn);
+            form.Controls.Add(creditLink);
 
             return form;
         }

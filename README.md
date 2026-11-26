@@ -6,6 +6,7 @@
 
 **An interactive, WebGL-accelerated 3D PC cooling, fan aerodynamics, and thermal pressure simulator — runnable in the browser or packaged as a single standalone Windows executable.**
 
+[![GitHub](https://img.shields.io/badge/GitHub-@Faishal--Monir-181717?style=flat-square&logo=github)](https://github.com/Faishal-Monir/AeroSim-3D-PC-Case-Airflow-Thermal-Physics-Studio)
 [![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL_2.0-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://threejs.org/)
@@ -190,7 +191,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ```text
 MIT License
 
-Copyright (c) 2026 AeroSim 3D Contributors
+Copyright (c) 2026 Faishal Monir (https://github.com/Faishal-Monir)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
