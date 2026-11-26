@@ -1,0 +1,188 @@
+{
+  ".oxlintrc.json": {
+    "mtime": 1794162789.1754484,
+    "seen": 1795710494.368344,
+    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1795711904.3621802,
+    "seen": 1795711965.7264082,
+    "ast_hash": "404ef9d391562d35824824821d26ecea",
+    "semantic_hash": ""
+  },
+  "src/App.tsx": {
+    "mtime": 1795711914.9523897,
+    "seen": 1795711965.7264082,
+    "ast_hash": "2c7fa8e830fcc0b0104993840895e515",
+    "semantic_hash": ""
+  },
+  "src/components/controls/CpuCoolerPanel.tsx": {
+    "mtime": 1794166149.489984,
+    "seen": 1795710494.368344,
+    "ast_hash": "f3242b62e27a606d03ab907fa3f258b3",
+    "semantic_hash": ""
+  },
+  "src/components/controls/FanConfigPanel.tsx": {
+    "mtime": 1794167803.1896217,
+    "seen": 1795710494.368344,
+    "ast_hash": "66194cd25fa1299c9d315485e886e18b",
+    "semantic_hash": ""
+  },
+  "src/components/controls/GpuPanel.tsx": {
+    "mtime": 1795711150.6332524,
+    "seen": 1795711401.085605,
+    "ast_hash": "c9e1462c5e97d7e29d36f388dcaca07b",
+    "semantic_hash": ""
+  },
+  "src/components/controls/PhysicsSettingsPanel.tsx": {
+    "mtime": 1794167884.915933,
+    "seen": 1795710494.368344,
+    "ast_hash": "03b1ff70dfddce812c1aeb5f937a21e7",
+    "semantic_hash": ""
+  },
+  "src/components/scene/CaseMeshBuilder.ts": {
+    "mtime": 1795711374.2215922,
+    "seen": 1795711401.085605,
+    "ast_hash": "5bce34180368324f7d4f994f9c6ab800",
+    "semantic_hash": ""
+  },
+  "src/components/scene/ParticleSimulator.ts": {
+    "mtime": 1795711825.3212428,
+    "seen": 1795711965.7264082,
+    "ast_hash": "56d5b7ac0eacf8b2c467fe3079f54289",
+    "semantic_hash": ""
+  },
+  "src/components/scene/SimulatorCanvas.tsx": {
+    "mtime": 1795712586.446861,
+    "seen": 1795712608.421168,
+    "ast_hash": "e36196264d5ad0faac3f802845d43045",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Header.tsx": {
+    "mtime": 1795711909.1664815,
+    "seen": 1795711965.7264082,
+    "ast_hash": "e94284208aa8ba839ab27d33d0b07056",
+    "semantic_hash": ""
+  },
+  "src/components/verdict/AirflowVerdictCard.tsx": {
+    "mtime": 1794166220.2486908,
+    "seen": 1795710494.368344,
+    "ast_hash": "216c18b98797067197ea9cb11edcbc8c",
+    "semantic_hash": ""
+  },
+  "src/main.tsx": {
+    "mtime": 1794162789.4364934,
+    "seen": 1795710494.368344,
+    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
+    "semantic_hash": ""
+  },
+  "src/types/simulator.ts": {
+    "mtime": 1795711094.563262,
+    "seen": 1795711401.085605,
+    "ast_hash": "fef7d15856e81e02b03faf3e5e38bfa9",
+    "semantic_hash": ""
+  },
+  "src/utils/audioSynthesizer.ts": {
+    "mtime": 1795711821.0446687,
+    "seen": 1795711965.7264082,
+    "ast_hash": "9efaa701239962a8da577924927ab628",
+    "semantic_hash": ""
+  },
+  "src/utils/cacheManager.ts": {
+    "mtime": 1795711818.776213,
+    "seen": 1795711965.7264082,
+    "ast_hash": "7fee83fbb54211850130f301a0a4a01e",
+    "semantic_hash": ""
+  },
+  "src/utils/fanTransform.ts": {
+    "mtime": 1795711120.8652165,
+    "seen": 1795711401.085605,
+    "ast_hash": "433887c1a9ae6dd8084f0412bd572768",
+    "semantic_hash": ""
+  },
+  "src/utils/hardwareDetector.ts": {
+    "mtime": 1795711823.096107,
+    "seen": 1795711965.7264082,
+    "ast_hash": "16949c304366affbfecbda939a61ab13",
+    "semantic_hash": ""
+  },
+  "src/utils/physicsEngine.ts": {
+    "mtime": 1795711126.5457406,
+    "seen": 1795711401.085605,
+    "ast_hash": "ae73e626bb3f741db39764f8d2556c5f",
+    "semantic_hash": ""
+  },
+  "src/utils/presets.ts": {
+    "mtime": 1795711152.8129547,
+    "seen": 1795711401.085605,
+    "ast_hash": "5e17fdfb2ecda3171d5378dea0aefeb9",
+    "semantic_hash": ""
+  },
+  "tsconfig.app.json": {
+    "mtime": 1794162789.2009685,
+    "seen": 1795710494.368344,
+    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1794162789.2059698,
+    "seen": 1795710494.368344,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": ""
+  },
+  "tsconfig.node.json": {
+    "mtime": 1794162789.2109716,
+    "seen": 1795710494.368344,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": ""
+  },
+  "vite.config.ts": {
+    "mtime": 1794162868.8189104,
+    "seen": 1795710494.368344,
+    "ast_hash": "87c175db4989695d0be74b04e810641f",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795712588.0932827,
+    "seen": 1795712608.421168,
+    "ast_hash": "0884b41a3ed72dd3d0cff6a6b471a754",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1795711817.1959927,
+    "seen": 1795711965.7264082,
+    "ast_hash": "5eda4a12cc81752ef766bc3b28be60af",
+    "semantic_hash": ""
+  },
+  "standalone/AeroSimLauncher.cs": {
+    "mtime": 1795711999.4407425,
+    "seen": 1795712020.412616,
+    "ast_hash": "b9817167a272917c17ebb643a4e15c07",
+    "semantic_hash": ""
+  },
+  ".github/workflows/release.yml": {
+    "mtime": 1795712483.0120413,
+    "seen": 1795712608.421168,
+    "ast_hash": "921b59fb8137ad645b204832139191ea",
+    "semantic_hash": ""
+  },
+  "docs/images/app-preview.png": {
+    "mtime": 1795712606.5390532,
+    "seen": 1795712608.421168,
+    "ast_hash": "ae51b382b8d8f368be8f5a0a9a3871dc",
+    "semantic_hash": ""
+  },
+  "docs/images/hero-banner.png": {
+    "mtime": 1795712529.4509866,
+    "seen": 1795712608.421168,
+    "ast_hash": "3ad906e3d4e08d9956666cff0f974808",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1795711904.379182,
+    "seen": 1795711965.7264082,
+    "ast_hash": "7fb1e9669768194c7924fcb834624bc3",
+    "semantic_hash": ""
+  }
+}
